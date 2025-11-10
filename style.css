@@ -1,0 +1,148 @@
+@font-face {
+    font-family: "TT Lakes";
+    src: url("TTLakes-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "TT Lakes";
+    src: url("TTLakes-Bold.woff") format("woff");
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "TT Lakes";
+    src: url("TTLakes-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+}
+
+:root {
+    --background-main: #F8F8F8;
+    --text-color: #1B1C21;
+    --nav-link-color: #7E7E82;
+    --highlight-border: #B8FFEC;
+    --white: #FFFFFF; 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--white);
+    font-family: "TT Lakes", sans-serif;
+    font-size: 16px;
+    margin: 0;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+bold {
+    font-weight: 700;
+}
+
+.main-menu {
+  min-width: 320px;
+  height: 100%;
+  background-color: #fff;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.main-menu__header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  border-bottom: 1px solid #e0e0e0;
+
+}
+
+.main-menu__btn-close {
+  cursor: pointer;
+  margin-right: 10px;
+
+}
+
+.main-menu__btn-search {
+   cursor: pointer;
+   margin-top:  3px; 
+ 
+}
+
+.main-menu__body {
+  padding: 10px 0;
+}
+
+.main__highlight{
+  display: flex;
+    
+}
+
+.main-menu__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.main-menu__item {
+  padding: 10px 16px;
+}
+
+.main-menu__link {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.main-menu__link:hover {
+  color: grey;
+}
+
+.main-menu__footer {
+  padding: 16px;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+}
+
+.main-menu__user-list {
+  display: flex;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+.main-menu__btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.main-menu__btn:hover {
+  opacity: 0.8;
+}
+
+.main-menu__mailto,
+.main-menu__call,
+.main-menu__lan {
+  margin: 10px 5px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.main-menu__lan a {
+  margin: 0 5px;
+  text-decoration: none;
+}
+
+.main-menu__lan a:hover {
+  text-decoration: underline;
+}
+
+
